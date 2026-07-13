@@ -1,5 +1,7 @@
 # OceanNER
 
+[English](README.md)
+
 基于 BERT 的海洋领域命名实体识别（NER）系统，支持 MLM 预训练 + CRF 序列标注两阶段训练。
 
 ## 模型架构

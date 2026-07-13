@@ -1,5 +1,7 @@
 # OceanNER
 
+[中文文档](README_CN.md)
+
 A BERT-based Named Entity Recognition (NER) system for ocean science domain, featuring two-stage training with MLM pre-training and CRF-enhanced sequence labeling.
 
 ## Model Architecture
