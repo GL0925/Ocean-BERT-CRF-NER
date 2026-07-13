@@ -1,0 +1,7 @@
+*.pyc
+.claude/
+.idea/
+.vscode/
+*.safetensors
+command.txt
+*.pth
